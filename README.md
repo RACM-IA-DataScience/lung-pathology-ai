@@ -9,6 +9,11 @@ pinned: false
 license: mit
 ---
 
+
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — Lung Pathology AI: Chest Disease Detection" width="100%" />
+</p>
+
 # AI in HealthCare - Chest Disease Detection
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue)
